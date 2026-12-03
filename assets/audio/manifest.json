@@ -1,92 +1,574 @@
 {
-  "schema_version": 1,
   "provider": "Fish Audio",
-  "model": "s2.1-pro-free",
-  "reference_mode": "inline reference; no saved voice profile",
-  "generated_at": "2026-11-05T18:25:16.111566+00:00",
+  "model": "s3-pro-free",
   "generated_narration": true,
-  "clips": {
-    "intro": {
-      "filename": "intro.mp3",
-      "title": "Meet Adam",
-      "caption": "Adam is curious about the science inside his muscles.",
-      "script": "Hi, I'm Adam. I'm twelve, and I love soccer. I already know I have Duchenne muscular dystrophy, or DMD. I'm curious about what happens inside my muscles. Will you explore the clues with me?",
-      "word_count": 34,
-      "duration_seconds": 16.718,
-      "bytes": 267492,
-      "sha256": "bef13a363d4ed580b392af08a90e9bb3f4eab799b5faf2857fdbdbb416c8c38e"
+  "clips": [
+    {
+      "id": "adam-624dca7ca13d",
+      "filename": "adam-624dca7ca13d.mp3",
+      "text": "I’m Adam. I’m twelve, and I love soccer. I have Duchenne muscular dystrophy, or DMD. Can you help me find out why stairs are getting harder?",
+      "model": "s3-pro-free",
+      "duration": 10.153605,
+      "sha256": "0fc67ce4461f3a160f5ad92f43b5c32bf373af180a2af83787addcdbcc260118",
+      "generation_fingerprint": "0f74f21fd943bc85a32c971e57ca98630c59bd2aff5852b45658a92a8d04214f"
     },
-    "cell-energy": {
-      "filename": "cell-energy.mp3",
-      "title": "Energy for a muscle pull",
-      "caption": "Mitochondria help release usable energy from food.",
-      "script": "Muscles need usable energy to contract. Inside a muscle cell, mitochondria help release that energy from food. Watch what happens when energy is available. In this model, the muscle cell pulls and becomes shorter when it contracts.",
-      "word_count": 37,
-      "duration_seconds": 18.207,
-      "bytes": 291316,
-      "sha256": "2e31bfe45502063ce39a42a20a21a6a72505cf8f60987ef2b18828a18031c00f"
+    {
+      "id": "adam-0aee14ccb5e7",
+      "filename": "adam-0aee14ccb5e7.mp3",
+      "text": "The membrane is the cell’s flexible boundary. It controls what goes in and out. Remember it. It’s a big clue!",
+      "model": "s3-pro-free",
+      "duration": 8.132109,
+      "sha256": "008c15a0e8d3c2e1ed8317443bc2b5b2e8c13025ee9c62cee06a23bf665d795f",
+      "generation_fingerprint": "c41489b9f5a4ef99b1d7964dd5b9832ea59d2ab4d9983092acddc6f22b983a37"
     },
-    "cell-parts": {
-      "filename": "cell-parts.mp3",
-      "title": "A cell team",
-      "caption": "Cell parts do different jobs and work together.",
-      "script": "Each cell part has a job. The nucleus holds DNA instructions. The membrane controls what enters and leaves. Cytoplasm is the space where many reactions happen. Together, these parts help a muscle cell work.",
-      "word_count": 34,
-      "duration_seconds": 18.207,
-      "bytes": 291316,
-      "sha256": "9bd85eb6637bb42d5d79a260ecccf147221b296b377bde0e4479fae6d8354493"
+    {
+      "id": "adam-d8a3af68780b",
+      "filename": "adam-d8a3af68780b.mp3",
+      "text": "Cytoplasm is the jelly that fills the cell. Lots of the cell’s work happens here.",
+      "model": "s3-pro-free",
+      "duration": 5.728163,
+      "sha256": "51aceb19ced948c1dfc355ca1c443d8d2a00f4d7d91f4b52edda910018af32e7",
+      "generation_fingerprint": "84bd32b064a7a955c8e8b1fc04a0f9148ff8dfc9de1a6dfac4c9add51f4b9505"
     },
-    "gene": {
-      "filename": "gene.mp3",
-      "title": "Instructions for support",
-      "caption": "A change in the DMD gene affects dystrophin production.",
-      "script": "My cells use DNA instructions to make proteins. A change in the DMD gene means they make little or no working dystrophin. Dystrophin normally helps support the muscle cell from inside, close to its membrane.",
-      "word_count": 35,
-      "duration_seconds": 16.666,
-      "bytes": 266657,
-      "sha256": "d20040b33683a6ebe9d69c6646ae9f88e66f145e02384674d16c146424e1a8bb"
+    {
+      "id": "adam-4c883a39d9eb",
+      "filename": "adam-4c883a39d9eb.mp3",
+      "text": "The nucleus holds DNA, my cell’s instruction book. It tells the cell what to build.",
+      "model": "s3-pro-free",
+      "duration": 6.001338,
+      "sha256": "75b075bacecafe3fe343ae1405d1a5cd2e1a4785937307d7b3e1169f65cb01fb",
+      "generation_fingerprint": "284465f7441e1b8deb9ee8710763132682fe1ca17b701af8020cd274f66b1879"
     },
-    "support-intro": {
-      "filename": "support-intro.mp3",
-      "title": "Make a fair comparison",
-      "caption": "Keep energy and contractions the same. Compare dystrophin support.",
-      "script": "Let's compare two muscle cells. Both get the same energy and the same number of contractions. We change only their dystrophin support. Predict which membrane will be more likely to stay protected as the cells pull.",
-      "word_count": 36,
-      "duration_seconds": 14.237,
-      "bytes": 227786,
-      "sha256": "86e1f9de418f1f6e1d2d7b8f7275f41e3781e59be44e8b2384483a45ef3776c1"
+    {
+      "id": "adam-189f471e9f0e",
+      "filename": "adam-189f471e9f0e.mp3",
+      "text": "Mitochondria release energy from food. My muscle cells are packed with them for soccer!",
+      "model": "s3-pro-free",
+      "duration": 5.946712,
+      "sha256": "1650f0f2ba02cc81cf9d694e4a8105c9f8642317f6858c28a3df7eebfe097b2c",
+      "generation_fingerprint": "ac6e0a5404a7d61e7719ac726dff7ff6f469facc20581d45fcb54143ad21a435"
     },
-    "support-result": {
-      "filename": "support-result.mp3",
-      "title": "Why damage can build up",
-      "caption": "Missing support makes membrane damage more likely over time.",
-      "script": "Both cells can contract at first. Without dystrophin's internal support, membrane damage is more likely. Too much calcium can enter and injure mitochondria. Over time, damaged muscle fibres can be lost. Our quick model speeds up that process.",
-      "word_count": 38,
-      "duration_seconds": 19.618,
-      "bytes": 313886,
-      "sha256": "228d188f89183d65f3fd7e052576979aeef7252a2a2af80e807bc0738adcee84"
+    {
+      "id": "adam-003264b57e46",
+      "filename": "adam-003264b57e46.mp3",
+      "text": "This is one of my muscle cells. It’s long and thin, so it’s called a fibre.",
+      "model": "s3-pro-free",
+      "duration": 5.127188,
+      "sha256": "0439d3cc8a3ae1a86e46cd63c8722c8cdf10b22315c5c540274fa8a168962765",
+      "generation_fingerprint": "15507e7f68e5d0e4680d791c8ba996b40a49f0e2f9b00b3bcf9c3523471780ff"
     },
-    "tissue": {
-      "filename": "tissue.mp3",
-      "title": "From cells to stairs",
-      "caption": "Loss of working muscle fibres can weaken a whole muscle.",
-      "script": "Muscle cells form tissue. Tissues make a muscle organ, which works in the musculoskeletal system. Fat and scar tissue cannot make an active muscle pull. When working fibres are lost, muscles weaken. That can make climbing stairs harder.",
-      "word_count": 38,
-      "duration_seconds": 17.267,
-      "bytes": 276270,
-      "sha256": "7d61fdacafddb7b923e1f01fdf8ef2af36e0534159ec46663f5b02e15c70811f"
+    {
+      "id": "adam-2876bc569b74",
+      "filename": "adam-2876bc569b74.mp3",
+      "text": "A tissue is a team of cells doing the same job.",
+      "model": "s3-pro-free",
+      "duration": 3.597392,
+      "sha256": "2bbb450c7cca1ae0d2dbde13859a2af31013bef97b32ee2d549782f4d3fa895d",
+      "generation_fingerprint": "328d36377ec8b5189cd645bd6f5bf319a3b76f263597c53d8559c3a279f88d30"
     },
-    "closing": {
-      "filename": "closing.mp3",
-      "title": "Keep asking questions",
-      "caption": "DMD is not a lack of effort. Care and research matter.",
-      "script": "Now I understand how a change inside cells can affect movement. DMD isn't caused by a lack of effort. There isn't a cure yet, but care helps people live well, and research keeps moving forward. Thanks for investigating with me!",
-      "word_count": 40,
-      "duration_seconds": 17.528,
-      "bytes": 280449,
-      "sha256": "3f86a987eee7cf055817ee5c073b14085ade47700d1cbafde7b73098772cbfbc"
+    {
+      "id": "adam-8f2bfb2b8bf6",
+      "filename": "adam-8f2bfb2b8bf6.mp3",
+      "text": "My thigh muscle is an organ: different tissues working together.",
+      "model": "s3-pro-free",
+      "duration": 4.744739,
+      "sha256": "bfbf753224651fdb7fbac15518a86a03696856065044eca4187a9f4f89c2b1d5",
+      "generation_fingerprint": "bbf53c49fb90b7afcf7057e14023e5cd9754f3e49b1b3e44f24fced92cf6dfda"
+    },
+    {
+      "id": "adam-21777a4b6ea4",
+      "filename": "adam-21777a4b6ea4.mp3",
+      "text": "Muscles and bones work together as an organ system.",
+      "model": "s3-pro-free",
+      "duration": 3.542766,
+      "sha256": "9e2e8a3781c30542df831a0aefad85d98ca66d63d52b7a89e1721786d7b33d5c",
+      "generation_fingerprint": "38575daf4ea2d1e48303afab54b5698756ab82c6654f856cf66af31ab56dde2a"
+    },
+    {
+      "id": "adam-9c4d1a22f1fd",
+      "filename": "adam-9c4d1a22f1fd.mp3",
+      "text": "And all my systems together make me, Adam!",
+      "model": "s3-pro-free",
+      "duration": 3.870567,
+      "sha256": "f8df860152bf32f7253ffcf017bf52b628bcd1d6f1d2c051b3a5e14c88abdbcd",
+      "generation_fingerprint": "43a23c05bbe43dfb210a81e41020c710c6be29b8c1624b45c8d6c01601d3b9bb"
+    },
+    {
+      "id": "adam-2f6d8fdcb79f",
+      "filename": "adam-2f6d8fdcb79f.mp3",
+      "text": "My muscle cells have nuclei. Inside each nucleus is DNA: instructions that tell the cell what to build.",
+      "model": "s3-pro-free",
+      "duration": 7.531134,
+      "sha256": "1ae0a457cdd241c01a56d8cecf97ab75de637fd9868afcad9583e31f8bd33f86",
+      "generation_fingerprint": "0a7c023485b7b7665b1207f1f323b3d037c00702e4ac5fea35493900974105c8"
+    },
+    {
+      "id": "adam-3aefe7b5fe43",
+      "filename": "adam-3aefe7b5fe43.mp3",
+      "text": "One part of the DNA is called the DMD gene. The cell’s builder reads it, and dystrophin is built.",
+      "model": "s3-pro-free",
+      "duration": 7.367596,
+      "sha256": "536408e66cabd65c5c4e1678bf6ad97c0f412903cfed75a71c8b1e2111f57c99",
+      "generation_fingerprint": "5e46f2ead7e40760de36a10c49a2b329d820b913f6c5b442d7a5465e9929febc"
+    },
+    {
+      "id": "adam-4091e4594e7a",
+      "filename": "adam-4091e4594e7a.mp3",
+      "text": "A mutation is a change in DNA. Sometimes, pieces of the DMD gene are missing. Other changes can happen too. It’s nobody’s fault.",
+      "model": "s3-pro-free",
+      "duration": 10.42678,
+      "sha256": "c9075383418fa20cd7b8a905b7d507c9313c96d969ac2f8ce05e7138963e09b6",
+      "generation_fingerprint": "b91befd2c9a8e26e166c9a462129d76ded40b1dec158179672232c52976993c0"
+    },
+    {
+      "id": "adam-c57116e14064",
+      "filename": "adam-c57116e14064.mp3",
+      "text": "In Duchenne muscular dystrophy, a changed DMD gene means little or no working dystrophin. The membrane loses important support when the cell pulls.",
+      "model": "s3-pro-free",
+      "duration": 11.246327,
+      "sha256": "945081f681af95afaee7babfdf14d1859763e976e1117738ebff2c5ef1b2b863",
+      "generation_fingerprint": "ecd62552fb4b9e1abe0d8e165ac189e40786e9484f5aff1815eaa68fa63d0bc5"
+    },
+    {
+      "id": "adam-fa845afee06c",
+      "filename": "adam-fa845afee06c.mp3",
+      "text": "The DMD gene is on the X chromosome. Most girls have two X chromosomes. Most boys have one X and one Y, so only one DMD gene.",
+      "model": "s3-pro-free",
+      "duration": 11.410227,
+      "sha256": "88e2192cbb246826e071fffb0bec6e32c14f48bc94923403fdee43320317587d",
+      "generation_fingerprint": "23d35a2fddfe2d469d648671ba4b4f88e012dcb09666affbcab266a3739eb07d"
+    },
+    {
+      "id": "adam-3ec622e68ff7",
+      "filename": "adam-3ec622e68ff7.mp3",
+      "text": "We get one sex chromosome from each parent. A second working copy often helps, but carriers can have symptoms too. Boys usually have only one copy.",
+      "model": "s3-pro-free",
+      "duration": 10.973152,
+      "sha256": "8c25ceb1eddb2008c23a4a8053bc250795f2115a9e4cec253c89bdc604a7d8e8",
+      "generation_fingerprint": "ba600e8e5ae7eab4463067b0c2822c8bd8b60889f43a76cf3708caa2eb6f3a0f"
+    },
+    {
+      "id": "adam-5d2d7de44b69",
+      "filename": "adam-5d2d7de44b69.mp3",
+      "text": "A new DMD gene change can happen even without a family history. Whether inherited or new, a gene change is nobody’s fault.",
+      "model": "s3-pro-free",
+      "duration": 9.607256,
+      "sha256": "6ac3761a43434685d761e8381d2fd72a65646d94b908cea489fa57b6c182c93f",
+      "generation_fingerprint": "649a01872a5c039e510eb9a81082575bc3399bdf0a4e146e4117206f4dc451e8"
+    },
+    {
+      "id": "adam-084a888d4b74",
+      "filename": "adam-084a888d4b74.mp3",
+      "text": "Something changed on my cell! Can you find the damage?",
+      "model": "s3-pro-free",
+      "duration": 3.815941,
+      "sha256": "c9e43222af36d50f9cd476b7be5ad09d39eb144d9da90f7ba08064505b47f445",
+      "generation_fingerprint": "d7aef725da392c8e8bb9600d7d840bfd091a980ad723ba94ce008b203aa4a828"
+    },
+    {
+      "id": "adam-6593c05c5226",
+      "filename": "adam-6593c05c5226.mp3",
+      "text": "You found a tear in the membrane! Now press Flex again.",
+      "model": "s3-pro-free",
+      "duration": 4.089116,
+      "sha256": "e8645aa1880bc48555bdd464a8464c18bb182cdb39c069f9124478d00d098a5b",
+      "generation_fingerprint": "b5d0d32006af56a4616f4b19f6881fdb2b4847eadb0b8ec057185b6f32e7dc4c"
+    },
+    {
+      "id": "adam-24304b13b200",
+      "filename": "adam-24304b13b200.mp3",
+      "text": "Uh oh. Something is rushing in through the tears. Can you find it?",
+      "model": "s3-pro-free",
+      "duration": 4.416916,
+      "sha256": "70ec617b9f85b6eaafb2b2dc92cc5ddbe836174b8cea32bd1ba3a87b25bc577f",
+      "generation_fingerprint": "b85fd1dfc681aaa80a3c9527a3748f26af632a07466d35d547bb4e786c118d54"
+    },
+    {
+      "id": "adam-471c12251215",
+      "filename": "adam-471c12251215.mp3",
+      "text": "That’s calcium. Cells need it to contract, but too much inside can cause damage. Now press Flex again.",
+      "model": "s3-pro-free",
+      "duration": 7.74966,
+      "sha256": "352655fdcb3850717876eed9cba2eaefd477739597a10ebb74a5caf86d5a019a",
+      "generation_fingerprint": "b73093da6f24bada9c6231ac4d1a388753399ebade3bf21adbfb034c57e92211"
+    },
+    {
+      "id": "adam-63b3ccb37caa",
+      "filename": "adam-63b3ccb37caa.mp3",
+      "text": "Look at my mitochondria, the cell’s power plants. Which one is injured?",
+      "model": "s3-pro-free",
+      "duration": 5.017914,
+      "sha256": "a5adc27c581beb47f8589e9daf3eab0c3dcf94e93def05974b32443e66f96275",
+      "generation_fingerprint": "c425b78b050aa01a331e5c2b79472bc715ac707c448c8d75e1d44b56833f9f50"
+    },
+    {
+      "id": "adam-cb702f81ffda",
+      "filename": "adam-cb702f81ffda.mp3",
+      "text": "Too much calcium can injure mitochondria, so the cell has less usable energy. Press Flex to skip ahead in time.",
+      "model": "s3-pro-free",
+      "duration": 8.077483,
+      "sha256": "e6ef3a09494a154dfaa9035f9b244e14c7b6a7923c3e259798f859afedb887e8",
+      "generation_fingerprint": "f9da29f52711203f6613db79f3a3e738f53ebdd18c7e81bfbc46cae2428546d4"
+    },
+    {
+      "id": "adam-b7eed5092729",
+      "filename": "adam-b7eed5092729.mp3",
+      "text": "Over time, damaged fibres can die. This model skips ahead. What has filled the space?",
+      "model": "s3-pro-free",
+      "duration": 6.656961,
+      "sha256": "a74ce1a091d06164553bc00c991e07bbc8a62f72f48f3fad2a18d6aacf2738bc",
+      "generation_fingerprint": "a6aade1e17542780959cafe4b50d190f96d3f18d2bdd607b73e735c9ca3c576a"
+    },
+    {
+      "id": "adam-6aa768193bed",
+      "filename": "adam-6aa768193bed.mp3",
+      "text": "Fat and scar tissue moved in, but they can’t pull. You solved the lab! Press the green button.",
+      "model": "s3-pro-free",
+      "duration": 6.438413,
+      "sha256": "6860e98deb397e813c0f5877fc2eb8f12ff376cdad9310784baf1c65e5fa9622",
+      "generation_fingerprint": "8b1453e7f8515152583094679dcd8f7bfcec6fd236a512da1310af8eb93c6d84"
+    },
+    {
+      "id": "adam-633c1db95134",
+      "filename": "adam-633c1db95134.mp3",
+      "text": "My muscles are made of cells, the smallest living units. Click through each part of the cell to learn its job, then press Keep going.",
+      "model": "s3-pro-free",
+      "duration": 8.951633,
+      "sha256": "048243ba49a096f77a09250f78a73fcb9c1e4424f1e319daa0b34a5dec3e3ab9",
+      "generation_fingerprint": "145c8923a216834eb83ded221dfef2dcdce60036387757f893cfd3bcc114bed3"
+    },
+    {
+      "id": "adam-357fe35532fa",
+      "filename": "adam-357fe35532fa.mp3",
+      "text": "Cells team up into bigger and bigger groups. Click through each level to learn how my muscles are organized, from one cell all the way to me.",
+      "model": "s3-pro-free",
+      "duration": 9.279456,
+      "sha256": "d53a906bc75566ed50fc3b840233e67c437e008b94b0af70a314acc08319d69d",
+      "generation_fingerprint": "6c19444fc7fdc5e658bc9bd1ff9647b33fcf9467945a6065f953280b64c0258d"
+    },
+    {
+      "id": "adam-6b342c8c58ec",
+      "filename": "adam-6b342c8c58ec.mp3",
+      "text": "Can you build me from the smallest piece up? Put the levels in order, smallest first.",
+      "model": "s3-pro-free",
+      "duration": 5.837438,
+      "sha256": "22bf5c35d46bbc1d71fde5f13efae60df558c8ede5bc91413e6d82c97a48adcb",
+      "generation_fingerprint": "6fafbab4f0ffa1d61914218b811b402eee254879c12b87b4d6387a750cd0fe6b"
+    },
+    {
+      "id": "adam-90013c1c1fa6",
+      "filename": "adam-90013c1c1fa6.mp3",
+      "text": "Perfect! Cell, tissue, organ, organ system, me. Press the green button.",
+      "model": "s3-pro-free",
+      "duration": 6.274512,
+      "sha256": "159b167f759c8829b2f975a65126cb87984b081947289ae6b97873dcbd84a097",
+      "generation_fingerprint": "21a27f32dd07890d63aaccfd6b86ead8172db92a9c0a9fb82cd2ac5d78148544"
+    },
+    {
+      "id": "adam-4503ef1fcf53",
+      "filename": "adam-4503ef1fcf53.mp3",
+      "text": "You’ve unlocked your first clue! Clues are saved in the case file on the right. Use them whenever you get stuck. Now answer this question.",
+      "model": "s3-pro-free",
+      "duration": 8.623832,
+      "sha256": "d3b90cf1de739f07fb5695bce8bb655904579ea672fc244ce771fedd92cd1242",
+      "generation_fingerprint": "3054dd88fc910b115288a15c57abafb8276b1458ff349e1ef1222a19cda66371"
+    },
+    {
+      "id": "adam-0311796bcb31",
+      "filename": "adam-0311796bcb31.mp3",
+      "text": "Inside each muscle cell, just under the membrane, is a protein called dystrophin. It works like a seatbelt, holding the membrane steady when the cell pulls.",
+      "model": "s3-pro-free",
+      "duration": 10.26288,
+      "sha256": "7c32af69f2569f50e580eeb083bdea1aad42dc40d673ca47f63a05625894bef1",
+      "generation_fingerprint": "0c8e56e68255355e4dce6cd519475f7c577820ebe3c580fe86062879cbc52344"
+    },
+    {
+      "id": "adam-bc5bf833c6b0",
+      "filename": "adam-bc5bf833c6b0.mp3",
+      "text": "Can you label my muscle cell on your own? Match each label to its number.",
+      "model": "s3-pro-free",
+      "duration": 4.744739,
+      "sha256": "f47fea4b9219d5f8e5811dc642603958ef1b17f098428a659e2c7043b4506585",
+      "generation_fingerprint": "c4de3c04425ce9813bcc61ff408e59c9b74258e1c753e047229df47826b21692"
+    },
+    {
+      "id": "adam-8e6eefd25cae",
+      "filename": "adam-8e6eefd25cae.mp3",
+      "text": "All labelled! Press Flex and watch my cell pull.",
+      "model": "s3-pro-free",
+      "duration": 3.979841,
+      "sha256": "169b00da1d929cd11ea7a22b6836bf6ff3e8c5cf8223a437454dffe7259bd5e4",
+      "generation_fingerprint": "823b117fb7bf6806f17c2c5f05c476b8637e9740378d361d9e8ba4024563a394"
+    },
+    {
+      "id": "adam-945afb78965c",
+      "filename": "adam-945afb78965c.mp3",
+      "text": "The filaments pull, and dystrophin holds the membrane steady. Press the green button.",
+      "model": "s3-pro-free",
+      "duration": 5.565147,
+      "sha256": "8c232a551247b919e419fd18be950fd822986d49a1cff0d6b6ae0c93e674cd71",
+      "generation_fingerprint": "6f7a2473b3b4814e51f34cfc00fb52a993bbfa4c29ab67b5fb3dcfaca34c84d3"
+    },
+    {
+      "id": "adam-d7943e4df57b",
+      "filename": "adam-d7943e4df57b.mp3",
+      "text": "Here’s a question to check what you learned about dystrophin.",
+      "model": "s3-pro-free",
+      "duration": 3.214943,
+      "sha256": "d24a1a0abaa6ab8ab57b354377c7b02b656c59fbe55c55205c4375a4460a21d4",
+      "generation_fingerprint": "0614fcf3fff507aa1ff7026e92c900fafeb55f66efa50d91f93f3a47b0a3a23c"
+    },
+    {
+      "id": "adam-39c1ed40dabf",
+      "filename": "adam-39c1ed40dabf.mp3",
+      "text": "This reference cell has working dystrophin. Press Flex to make it pull, and watch the membrane.",
+      "model": "s3-pro-free",
+      "duration": 6.274512,
+      "sha256": "20627afb40b954c834d57b2567dd5360737c5912e81dc258a453b1742c96c180",
+      "generation_fingerprint": "4b0162757d7623769809827a5ef10f4f71825bac8ebef554657e341714dfb0cc"
+    },
+    {
+      "id": "adam-b593a23d1083",
+      "filename": "adam-b593a23d1083.mp3",
+      "text": "See? Dystrophin helps protect the membrane. Switch it off to model my DMD cell, then press Flex again.",
+      "model": "s3-pro-free",
+      "duration": 7.367596,
+      "sha256": "ecb23cd2c16c696b87a3412f1e2af9d54455a637acbc6ab132a073513c15eebd",
+      "generation_fingerprint": "511cf7085ae4ee4dae3df62a3fab172197907e0f99d3eb71dfdda565a85ba07b"
+    },
+    {
+      "id": "adam-8bb44b2960e4",
+      "filename": "adam-8bb44b2960e4.mp3",
+      "text": "This fresh model cell has no working dystrophin. Press Flex and watch closely. Changing the model is not a treatment.",
+      "model": "s3-pro-free",
+      "duration": 9.006281,
+      "sha256": "522522e4ea0a535b7c24c6bf663b39c3808325d68de6935d5bcfc5c4b5c48410",
+      "generation_fingerprint": "fc05d921bbed474d32723b305203e9f45f8405848748b2313579b1e467720a68"
+    },
+    {
+      "id": "adam-31d011958aa9",
+      "filename": "adam-31d011958aa9.mp3",
+      "text": "It still pulls! Press Flex again.",
+      "model": "s3-pro-free",
+      "duration": 3.378844,
+      "sha256": "ada29bf4844ed27946a0e982c1cb79a04a0db81a82474e80c10815cb297583b4",
+      "generation_fingerprint": "a9431b50cd5e77bca32ada10bb6ee708c888efcecd8576b1ca0c4dffc1bbb9e3"
+    },
+    {
+      "id": "adam-f00e1ffdf08e",
+      "filename": "adam-f00e1ffdf08e.mp3",
+      "text": "Damage builds up over time, and the fibre can die. Press Flex to skip ahead in the model.",
+      "model": "s3-pro-free",
+      "duration": 6.110612,
+      "sha256": "3cd766ce13925cca58af184db969aaf55a1bd75192e711ce47af4302fc306f63",
+      "generation_fingerprint": "f14aceb3cd321013637aa6765b00355bd82b159135f0c02ee3984a7228d63fd7"
+    },
+    {
+      "id": "adam-3406074a70cf",
+      "filename": "adam-3406074a70cf.mp3",
+      "text": "A muscle’s strength comes from its working fibres. In DMD, fibres are lost and replaced by fat and scar tissue, which can’t pull.",
+      "model": "s3-pro-free",
+      "duration": 10.09898,
+      "sha256": "d4937ebbb12986b2af0e5e69ea3de6e56e0360a0bdd5f2249760300fbcdf14d8",
+      "generation_fingerprint": "0c3ffc2bf37dc60082b179a540e2c5bf4510586799d0ff7d8265df498c309909"
+    },
+    {
+      "id": "adam-bbb82f5c601f",
+      "filename": "adam-bbb82f5c601f.mp3",
+      "text": "Damaged cells make weaker tissue. Weaker tissue makes a weaker muscle. That’s why stairs get harder, even when I try my best.",
+      "model": "s3-pro-free",
+      "duration": 8.733107,
+      "sha256": "c22f44ae5767ce7d8226ac385be4ccd92cddbd92a76704b7aeaa33f349e1081c",
+      "generation_fingerprint": "d12f24133480981021c2762715937503184e9b2357969a1db9de5a1fba7eb670"
+    },
+    {
+      "id": "adam-8d34a537b26a",
+      "filename": "adam-8d34a537b26a.mp3",
+      "text": "Move the slider through this made-up timeline. Find when stairs first get hard in the model, then press Lock in. Real people vary.",
+      "model": "s3-pro-free",
+      "duration": 9.060907,
+      "sha256": "60fb77f900f0c6797315402925804e9650ebc9e95c48f3fff90047e50bbc0cb1",
+      "generation_fingerprint": "e6539aeebafd32dd409a566c2207251ce87bd0c194a80c697388f8f2cc7e8c02"
+    },
+    {
+      "id": "adam-5d3a51f5c425",
+      "filename": "adam-5d3a51f5c425.mp3",
+      "text": "Exactly! With fewer working fibres, stairs got harder. Press the green button.",
+      "model": "s3-pro-free",
+      "duration": 6.110612,
+      "sha256": "2b5e79c2eac5cf3b518c5e4d930b90abf9b527744ee4d834cbf94513641c0f9b",
+      "generation_fingerprint": "719c39e813e1ddec48ac545ffb2dbef72b42b91eed48d123c906b88c8f2ca54b"
+    },
+    {
+      "id": "adam-7f189e4f3dbe",
+      "filename": "adam-7f189e4f3dbe.mp3",
+      "text": "Be a pathologist! First look at drawings, then at real images from a microscope.",
+      "model": "s3-pro-free",
+      "duration": 5.728163,
+      "sha256": "f7199e35ce2c59f2cdfbf75802afa74e3b3b651c114777d4dcc50008494687cd",
+      "generation_fingerprint": "492b95bf1f3c31b0978147af82d3c9d1e925e1baa417bb67dc3c416632a0e61e"
+    },
+    {
+      "id": "adam-4585a7ed4e64",
+      "filename": "adam-4585a7ed4e64.mp3",
+      "text": "Time to solve my case! Put the clue cards in order, from the gene all the way to the stairs.",
+      "model": "s3-pro-free",
+      "duration": 6.656961,
+      "sha256": "300a1e4899a8277d02fdb6c3a2604f89a2cc296fa6f73d1061bf5c81a6dbce43",
+      "generation_fingerprint": "6167ff9c9299cee79c91cae5ecc790b8920ed6146322e2550ddb26635f50b7cb"
+    },
+    {
+      "id": "adam-a672d929108c",
+      "filename": "adam-a672d929108c.mp3",
+      "text": "You got the order! Now answer five questions to close my case.",
+      "model": "s3-pro-free",
+      "duration": 4.471565,
+      "sha256": "4518e0dc501fcbee77c061a57eba5c9906eab3b0a88a292f8a6fb29ca6d83ea0",
+      "generation_fingerprint": "5c13c025387174a957764a1c8f73aea150e7bfc9025908edafc578d2a17173c5"
+    },
+    {
+      "id": "adam-5629f39e1c35",
+      "filename": "adam-5629f39e1c35.mp3",
+      "text": "Case closed! A changed gene means little or no working dystrophin. Damaged muscle fibres can be replaced by fat and scar tissue, making stairs harder.",
+      "model": "s3-pro-free",
+      "duration": 11.355578,
+      "sha256": "2f44eee089ff21babd852a3fafd83e54cfae1d7b7a699a657cce68bcf6ef2f00",
+      "generation_fingerprint": "898d94961f2a2eac0025613dd9a4c41024dadab9988cd6fccb31b10a667d3693"
+    },
+    {
+      "id": "adam-9888ef610a7b",
+      "filename": "adam-9888ef610a7b.mp3",
+      "text": "There’s no cure yet, but medicine, physiotherapy, and care for my heart and breathing help me a lot. Scientists are working on new treatments every year.",
+      "model": "s3-pro-free",
+      "duration": 10.044354,
+      "sha256": "887f0795822d1761a72ced35c4fdf4c7a4035a088b1ba9ab6aa9715d81db8855",
+      "generation_fingerprint": "f05b1c308259fd75be82f2702d8463ce1ce0bad83b0a377bd7b1138664beccf9"
+    },
+    {
+      "id": "adam-3d99ab8ef7dc",
+      "filename": "adam-3d99ab8ef7dc.mp3",
+      "text": "I’m still Adam. I still love soccer and hanging out with my friends. DMD changes how my muscles work. It doesn’t change who I am.",
+      "model": "s3-pro-free",
+      "duration": 9.334082,
+      "sha256": "4e9c7f45b6d324da2fbc04c66fcbbc5ae0edd562e45a3c2d938adcce422241e8",
+      "generation_fingerprint": "beb739cc69c47b798277aab4405e1a29a31fb9226210ea26affc38262cf2e1dd"
+    },
+    {
+      "id": "adam-e04eca5e7b0b",
+      "filename": "adam-e04eca5e7b0b.mp3",
+      "text": "Congratulations, detective! You followed the clues from a tiny change in DNA, to a missing protein, to torn muscle cells. That’s real science detective work!",
+      "model": "s3-pro-free",
+      "duration": 11.90195,
+      "sha256": "0fab7ca540caa864262bcd6a59d67a9a11a5279a619b8315b22453e93404ed0a",
+      "generation_fingerprint": "e7ab7b4da73e1b721c1830618baa81696e6701078468a2442a5615528c1f57cd"
+    },
+    {
+      "id": "adam-76ba9d81e75b",
+      "filename": "adam-76ba9d81e75b.mp3",
+      "text": "Nice detective work! Press the green button.",
+      "model": "s3-pro-free",
+      "duration": 3.214943,
+      "sha256": "2721fd9624ff4fbd888fbaeb0816b4103b34df2402ee97429f9e8de78f53aa0b",
+      "generation_fingerprint": "84ceaad13f961acfb28c9605c7041eb2e45765aaece406e9619266ccf5e87631"
+    },
+    {
+      "id": "adam-464bba913160",
+      "filename": "adam-464bba913160.mp3",
+      "text": "Nice! Keep going.",
+      "model": "s3-pro-free",
+      "duration": 1.903696,
+      "sha256": "76863d1cf42e0a8eb7c0e7bdaf36ac5d8eecc2368ae4b41be48fa58a8799f0d2",
+      "generation_fingerprint": "369c01cd37e6eb63686fb27d1ae46eaf7917343ac72523bfb40f3322a8c2c9b8"
+    },
+    {
+      "id": "adam-12b82d342b64",
+      "filename": "adam-12b82d342b64.mp3",
+      "text": "Not quite. Clue 1 can help. Then try again.",
+      "model": "s3-pro-free",
+      "duration": 3.870567,
+      "sha256": "5b17ace32867ca79191ae9864d0812e8b66bac80c37fb0777d73921f872ef621",
+      "generation_fingerprint": "74cd14cd5978359f872b185bf4ca873174f805a1cc14232682b6e79920f4f8f7"
+    },
+    {
+      "id": "adam-7bdd8e443169",
+      "filename": "adam-7bdd8e443169.mp3",
+      "text": "Not quite. Clue 2 can help. Then try again.",
+      "model": "s3-pro-free",
+      "duration": 3.979841,
+      "sha256": "7c93390bae308b0878a5e48cc1f47b7d36383ebdcdd0d20bd44674acd61cb0f4",
+      "generation_fingerprint": "e944a3fdfaaf4669fa0b21aaf64a4a42243bc6143955bb06de69e7b8cf63b7e4"
+    },
+    {
+      "id": "adam-82b29da1079b",
+      "filename": "adam-82b29da1079b.mp3",
+      "text": "Not quite. Clue 3 can help. Then try again.",
+      "model": "s3-pro-free",
+      "duration": 3.870567,
+      "sha256": "c6efd0bd2f35c87d44f90c637672151841ea4a9f0fa56634c6960cccbc48288e",
+      "generation_fingerprint": "24aa13636508ac88e44b430269c816b9bbfa031d0739ae03eb06d068bd3b3684"
+    },
+    {
+      "id": "adam-68347672a095",
+      "filename": "adam-68347672a095.mp3",
+      "text": "Not quite. Clue 4 can help. Then try again.",
+      "model": "s3-pro-free",
+      "duration": 3.815941,
+      "sha256": "50c5888dd47c0c8a240a47e1e1abd2cd3c6e21e36fb59bab094aa95127a839e4",
+      "generation_fingerprint": "5d95acf0b91322398301b834567cc1ff5c38e276d1a4e9e4210aa7a3e5087b01"
+    },
+    {
+      "id": "adam-3b7b3d1b27ed",
+      "filename": "adam-3b7b3d1b27ed.mp3",
+      "text": "Not quite. Clue 5 can help. Then try again.",
+      "model": "s3-pro-free",
+      "duration": 4.034467,
+      "sha256": "2e7675f0a6c34ef77e2db79bbf905abddc2b3fdc9dad2028362dc16f577951a0",
+      "generation_fingerprint": "6cc431cdf6a05479fd1e5dfa7f13e55b6195a81584b98ad43d92a6ee49c8fc48"
+    },
+    {
+      "id": "adam-3d980ad412ce",
+      "filename": "adam-3d980ad412ce.mp3",
+      "text": "Not quite. Clue 6 can help. Then try again.",
+      "model": "s3-pro-free",
+      "duration": 3.870567,
+      "sha256": "bdbe040b3bfebf006dc5b72f1f542775c9d8ce41db1080de35f155255d603095",
+      "generation_fingerprint": "3044b6927c1c1cab9cf13bf70cc3ae53383a8a1cb50a32366e58214902659625"
+    },
+    {
+      "id": "adam-2b7eaf3a67ba",
+      "filename": "adam-2b7eaf3a67ba.mp3",
+      "text": "Not quite. Clue 7 can help. Then try again.",
+      "model": "s3-pro-free",
+      "duration": 4.143741,
+      "sha256": "134564c7d259a9d4db18a5de278a01d1527b4166a03389e745088b0145c75eb3",
+      "generation_fingerprint": "761c592ec578b0467859fe9c30deeaddddc83608b8901ef5f45feace4198c5de"
+    },
+    {
+      "id": "adam-ca0c6586467c",
+      "filename": "adam-ca0c6586467c.mp3",
+      "text": "Not quite. Clue 8 can help. Then try again.",
+      "model": "s3-pro-free",
+      "duration": 3.925193,
+      "sha256": "1a9a0e1ac6dcc1fad3613855b37363e70006f91ed9edec54b1481c0a8f6903d3",
+      "generation_fingerprint": "a5088e85ce34e1ee1a644da25b71851e974467d94ddc7c4b6839de2b969424f1"
+    },
+    {
+      "id": "adam-69aed685ee25",
+      "filename": "adam-69aed685ee25.mp3",
+      "text": "Not quite. Clue 9 can help. Then try again.",
+      "model": "s3-pro-free",
+      "duration": 3.925193,
+      "sha256": "14d355cd67d820ab4ad6ad3621f49bbb8f1480b78ebee225a016484a9f3b1bcd",
+      "generation_fingerprint": "e02bd0f2b23ee255649bd9069cb17b20d14c7878b1a1db81ff4948514393eb28"
+    },
+    {
+      "id": "adam-186ed6593cf0",
+      "filename": "adam-186ed6593cf0.mp3",
+      "text": "Not quite. Clue 10 can help. Then try again.",
+      "model": "s3-pro-free",
+      "duration": 3.925193,
+      "sha256": "dde2557c4194c22fa5c5d6f1e8eb62b437f4d38769ea03b9179696375541e045",
+      "generation_fingerprint": "7efee184f77b5e70bc1583234d66589af2ef245288f19e3904bc42483943f5fc"
     }
-  },
-  "voice": "Synthetic Adam voice from an authorized reference; cleaned-reference preview approved by project owner.",
-  "review": "File duration and playback checks completed separately. The preview was reviewed by the project owner; a full human pronunciation review is recommended."
+  ]
 }
