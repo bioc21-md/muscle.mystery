@@ -1,4 +1,3 @@
-All diagrams and icons are inline SVG in script.js (LabArt factories).
-Local prerecorded narration belongs in audio/, with matching transcripts.
-No fonts, raster images, tracking, credentials, source recordings or external
-runtime services belong in this folder. See the project Delivery notes.
+Local media for the Muscle Mystery case-file version.
+Audio: 63 prerecorded Fish Audio S3 Pro clips. See audio/transcripts.md and manifest.json.
+Production helpers and the source voice recording are deliberately outside this directory.
