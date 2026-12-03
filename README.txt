@@ -1,3 +1,6 @@
-All website graphics are inline SVG created in script.js (MuscleArt factories).
-This folder is reserved for future locally hosted assets. No fonts, raster images,
-tracking scripts or external resources are required by the current experience.
+Muscle Mystery: Adam’s case file
+
+Live website: https://bioc21-md.github.io/muscle.mystery/
+
+Open index.html to use the local copy. Keep assets/audio beside the main files.
+See README.md for current editing, narration and GitHub Pages publishing instructions.
