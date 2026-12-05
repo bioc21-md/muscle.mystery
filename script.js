@@ -345,7 +345,7 @@ const ORDER_SHUFFLE = ['tear','stairs','gene','lost','nodys'];
 
 /* ---------- State ---------- */
 const state = {
-  view:'intro', started:false, sound:false, reduced:matchMedia('(prefers-reduced-motion: reduce)').matches,
+  view:'intro', started:false, introReady:false, sound:false, reduced:matchMedia('(prefers-reduced-motion: reduce)').matches,
   unlocked:0, step:[0,0,0,0,0], reached:[0,0,0,0,0], done:[false,false,false,false,false], clues:[false,false,false,false,false,false],
   answers:{}, firstTry:{}, adam:null,
   cells:{stage:0, part:null, seen:[], level:null, levels:[], placed:[], msg:'', ok:false},
@@ -675,7 +675,10 @@ function tissueLive(age) {
 
 /* ---------- Views ---------- */
 function introView() {
-  return `<section class="intro"><div class="intro-copy"><h1 id="view-title" tabindex="-1">A small change.<br><em>A muscle mystery.</em></h1>${adamSays('I’m Adam. I’m twelve, and I love soccer. I have Duchenne muscular dystrophy, or DMD. Can you help me find out why stairs are getting harder?')}<p class="subtext">Adam has Duchenne muscular dystrophy (DMD). Explore his cells, run the muscle lab, and collect clues in the case file.</p><div class="intro-actions">${btn('start-sound', icon('sound') + ' Start with Adam’s voice', 'start-sound', 'primary')}${btn('start-quiet', 'Start without sound ' + icon('arrow'), 'start-quiet')}</div><p class="intro-footnote">Adam is fictional. Your progress stays here until you refresh.</p></div><div class="intro-art">${A.adam({portrait:false})}</div></section>`;
+  return `<section class="intro"><div class="intro-copy"><h1 id="view-title" tabindex="-1">A small change.<br><em>A muscle mystery.</em></h1>${adamSays('I’m Adam. I’m twelve, and I love soccer. I have Duchenne muscular dystrophy, or DMD. Can you help me find out why stairs are getting harder?')}<p class="subtext">Adam has Duchenne muscular dystrophy (DMD). Explore his cells, run the muscle lab, and collect clues in the case file.</p><div class="intro-actions">${btn('start-sound', introStartLabel(), 'start-sound', 'primary')}${btn('start-quiet', 'Start without sound ' + icon('arrow'), 'start-quiet')}</div><p class="intro-footnote">Adam is fictional. Your progress stays here until you refresh.</p></div><div class="intro-art">${A.adam({portrait:false})}</div></section>`;
+}
+function introStartLabel() {
+  return state.introReady || voice.status === 'error' ? icon('arrow') + ' Begin investigation' : icon('sound') + ' Hear Adam’s introduction';
 }
 function stepper(i) {
   const steps = CHAPTERS[i].steps; if (steps.length < 2) return '';
@@ -749,10 +752,11 @@ function freezeScene(frozen) {
 }
 function updateReadBtn() {
   const b = $('#read-btn');
-  const labels = {loading:'Cancel loading',playing:'Pause Adam',paused:'Resume Adam',ended:'Hear Adam again',error:'Retry Adam’s voice',idle:'Hear Adam'};
+  const labels = {loading:'Cancel loading',playing:'Pause Adam',paused:'Resume Adam',ended:'Hear Adam again',error:'Retry Adam’s voice',blocked:'Hear Adam',idle:'Hear Adam'};
   if (b) b.innerHTML = icon(voice.status === 'playing' ? 'pause' : 'sound') + `<span>${labels[voice.status] || labels.idle}</span>`;
   const replay = $('#replay-voice'); if (replay) replay.disabled = voice.status === 'loading';
   const status = $('#voice-status'); if (status) status.textContent = voice.notice;
+  const start = $('#start-sound'); if (start) start.innerHTML = introStartLabel();
 }
 function stopSpeaking() {
   ++voice.token; ++voice.playAttempt; clearTimeout(voice.loadTimer);
@@ -772,11 +776,16 @@ function audioFailed(token) {
   voice.status = 'error'; voice.notice = 'Audio is unavailable. Adam’s full words are above; every activity still works.';
   speaking = false; freezeScene(false); updateReadBtn(); scheduleScene();
 }
-function playCurrentAudio(player, token) {
+function playCurrentAudio(player, token, autoplay = false) {
   const attempt = ++voice.playAttempt;
-  player.play().catch(() => {
+  player.play().catch(error => {
     // An intentional pause can reject an earlier play() promise with AbortError.
-    if (token === voice.token && attempt === voice.playAttempt && voice.status !== 'paused') audioFailed(token);
+    if (token !== voice.token || attempt !== voice.playAttempt || voice.status === 'paused') return;
+    if (autoplay && error.name === 'NotAllowedError') {
+      // A browser requiring a tap is not a broken audio file. Keep the intro visible.
+      stopSpeaking(); voice.status = 'blocked';
+      voice.notice = 'Tap “Hear Adam’s introduction” to turn on sound.'; updateReadBtn();
+    } else audioFailed(token);
   });
 }
 function resumeSpeaking() {
@@ -785,14 +794,22 @@ function resumeSpeaking() {
   voice.status = 'loading'; voice.loadTimer = setTimeout(() => audioFailed(token), 12000); updateReadBtn();
   playCurrentAudio(p, token);
 }
-function speak(text) {
+function speak(text, autoplay = false) {
   text = normalizeDialogue(text || ''); if (!text) return;
   stopSpeaking(); voice.text = text;
   const clip = voiceCatalog[text], token = voice.token;
   if (!clip) { audioFailed(token); return; }
   const p = new Audio(); voice.player = p; p.preload = 'auto';
   voice.status = 'loading'; voice.notice = ''; voice.loadTimer = setTimeout(() => audioFailed(token), 12000); freezeScene(true); updateReadBtn();
-  p.onplaying = () => { if (token !== voice.token || voice.status === 'paused' || voice.status === 'error') { p.pause(); return; } clearTimeout(voice.loadTimer); voice.status = 'playing'; speaking = true; freezeScene(false); updateReadBtn(); };
+  p.onplaying = () => {
+    if (token !== voice.token || voice.status === 'paused' || voice.status === 'error') { p.pause(); return; }
+    clearTimeout(voice.loadTimer); voice.status = 'playing'; speaking = true;
+    if (state.view === 'intro') {
+      state.introReady = true;
+      if (autoplay) { state.sound = true; lastSpoken = text; renderNav(); }
+    }
+    freezeScene(false); updateReadBtn();
+  };
   p.onwaiting = () => { if (token !== voice.token || voice.status === 'paused') return; voice.status = 'loading'; clearTimeout(voice.loadTimer); voice.loadTimer = setTimeout(() => audioFailed(token), 12000); speaking = false; freezeScene(true); updateReadBtn(); };
   p.onended = () => {
     if (token !== voice.token) return;
@@ -802,7 +819,7 @@ function speak(text) {
   p.onerror = () => audioFailed(token);
   p.src = './assets/audio/' + clip.file;
   // Rejected autoplay and missing files never create a progression gate.
-  playCurrentAudio(p, token);
+  playCurrentAudio(p, token, autoplay);
 }
 function replayNarration() {
   if (state.view === 1 && state.step[1] === 0 && state.dys.stage > 0) {
@@ -852,7 +869,14 @@ function labMiss() { const l = state.lab; l.ok = false; l.msg = 'Not that one. L
 function action(e) {
   const el = e.target.closest('[data-action]'); if (!el || el.disabled) return;
   const a = el.dataset.action, d = el.dataset, i = state.view;
-  if (a === 'start-sound' || a === 'start-quiet') { state.started = true; state.sound = a === 'start-sound'; go(0, 0); return; }
+  if (a === 'start-sound' || a === 'start-quiet') {
+    state.sound = a === 'start-sound';
+    // The first sound gesture introduces Adam instead of skipping his opening line.
+    if (state.sound && !state.introReady && voice.status !== 'error') {
+      renderNav(); lastSpoken = bubbleText(); speak(lastSpoken); return;
+    }
+    state.started = true; go(0, 0); return;
+  }
   if (a === 'next') { next(); return; }
   if (a === 'back') { go(i, state.step[i] - 1); return; }
   if (a === 'goto-step') { go(i, Number(d.step)); return; }
@@ -970,6 +994,8 @@ function boot() {
   document.addEventListener('visibilitychange', () => { if (document.hidden) { pauseSpeaking(); clearTimeout(sceneTimer); if (state.view === 1 && state.step[1] === 0) { state.dys.auto = false; const button = $('#scene-auto'); if (button) button.innerHTML = icon('play') + ' Play'; } } });
   for (const id of ['teacher-dialog', 'clue-dialog']) $('#' + id).addEventListener('close', () => { lastSpoken = ''; autoRead(); scheduleScene(); });
   render(false);
+  // Try the welcome once. If autoplay is blocked, a visible button starts this same clip.
+  speak(bubbleText(), true);
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot, {once:true}); else boot();
 })();
